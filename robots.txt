@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hydrospaw.online/sitemap.xml
